@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ألعاب محمود ناصر</title>
+<meta name="description" content="موقع محمود ناصر الرسمي، وفيه لعبة كروت الكورة MN Game.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;800&family=Reem+Kufi:wght@700&display=swap">
+<style>
+/* layout: hero with four-lane road, then one card per game */
+:root{color-scheme:dark;--bg:#0c1020;--panel:#151b31;--fg:#eef0fa;--muted:#a3abca;--line:#2a3252;--road:#1d2338;--amber:#ffc247;--pitch:#35d49a}
+body{background:var(--bg);color:var(--fg);font-family:Cairo,Tahoma,sans-serif;font-size:16px;line-height:1.8}
+.wrap{max-width:920px;margin:auto;padding-block:32px 40px;padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px))}
+h1,h2{font-family:"Reem Kufi",Cairo,sans-serif;margin:0;line-height:1.3}
+h1{font-size:clamp(2.6rem,11vw,5rem)}
+header{text-align:center}
+header p{color:var(--muted);margin:4px 0 24px}
+main{display:grid;gap:20px;margin-top:32px;grid-template-columns:minmax(0,480px);justify-content:center}
+article{background:var(--panel);border:1px solid var(--line);border-radius:18px;padding:20px;display:flex;flex-direction:column;gap:10px}
+article h2{font-size:1.6rem}
+article p{margin:0;color:var(--muted)}
+.art{height:130px;border-radius:12px;background:#1d2338;display:flex;align-items:center;justify-content:center;overflow:hidden}
+.tags{display:flex;gap:8px;flex-wrap:wrap}
+.tags span{border:1px solid var(--line);border-radius:99px;padding:0 12px;font-size:.85rem}
+.soon{margin-top:auto;text-align:center;border:1px dashed var(--line);border-radius:12px;padding:8px;color:var(--muted)}
+footer{margin-top:32px;border-top:1px solid var(--line);padding-top:16px;color:var(--muted);text-align:center}
+*{box-sizing:border-box}body{margin:0}
+.play{margin-top:auto;display:block;text-align:center;background:var(--amber);color:#0c1020;font-weight:800;border-radius:12px;padding:10px;text-decoration:none}
+.play:focus-visible{outline:3px solid var(--fg);outline-offset:2px}
+</style>
+</head>
+<body>
+<div class="wrap" dir="rtl" lang="ar">
+<header>
+<h1>محمود ناصر</h1>
+<p>أهلاً بيك. دي لعبتي اللي بشتغل عليها.</p>
+</header>
+<main>
+<article>
+<div class="art" aria-hidden="true"><svg viewBox="0 0 200 130" width="200" height="130"><g stroke="#0c1020" stroke-width="3"><rect x="48" y="28" width="56" height="80" rx="8" fill="#a3abca" transform="rotate(-14 76 68)"/><rect x="96" y="28" width="56" height="80" rx="8" fill="#ffc247" transform="rotate(14 124 68)"/><rect x="72" y="18" width="56" height="84" rx="8" fill="#35d49a"/></g><circle cx="100" cy="60" r="15" fill="#eef0fa"/><path d="M100 52l8 6-3 9h-10l-3-9z" fill="#0c1020"/></svg></div>
+<h2>MN Game</h2>
+<p>لعبة كروت كورة: افتح الباكات، ابني تشكيلتك 4-3-3، والعب ماتشات ضد الكمبيوتر بضربات جزاء.</p>
+<div class="tags"><span>كورة</span><span>كروت</span><span>تجميع</span></div>
+<a class="play" href="mn-game.html">العب دلوقتي</a>
+</article>
+</main>
+<footer>© 2026 محمود ناصر</footer>
+</div>
+</body>
+</html>
